@@ -26,3 +26,17 @@
   * At the main splash page of the site I'd like to:
     * Have a 'Demo User' button available to click with default access to the site as a normal user
     * This 'Demo User' should have pre-populated data as well as access to common site features to check out various CRUD aspects 
+
+
+
+## Live Chat
+
+### Messaging
+
+* As a user, I want to be able to join live chat channels enabled within the site
+  * At each server's page, have the option to load live chat window to send messages realtime to other server users
+  * As a user, I should be able to edit or delete previously sent live chat messages
+  * As a feature, the Live Chat should be modal-based or otherwise to enable hiding/showing feature
+
+
+## 
