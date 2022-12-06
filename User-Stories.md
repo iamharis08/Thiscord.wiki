@@ -31,7 +31,7 @@
 
 ## Live Chat
 
-### Messaging
+### Message System (Modal)
 
 * As a user, I want to be able to join live chat channels enabled within the site
   * At each server's page, have the option to load live chat window to send messages realtime to other server users
@@ -39,4 +39,13 @@
   * As a feature, the Live Chat should be modal-based or otherwise to enable hiding/showing feature
 
 
-## 
+## Direct Messages
+
+### Private Server / Splash Page and Messaging:
+
+* As a logged in user, I want to have a splash page of my private server links
+  * At login, user is redirected to personal direct message splash page with display of messages between users
+  * User should be able to 'add' (send) and edit / delete messages to users 
+  * User should be receive and respond to messages from other users
+  * Users messages should display in similar 'thread' style fashion as channel messages 
+
