@@ -1,1 +1,1 @@
-![](https://media.discordapp.net/attachments/1047923210592735294/1049817651100270623/image.png?width=807&height=686)
+![schema](https://user-images.githubusercontent.com/106632610/206045481-93645dfe-ce2e-40f5-9df4-6438341ef12a.png)
