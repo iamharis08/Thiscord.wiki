@@ -1,0 +1,28 @@
+# User Stories
+
+## Users
+
+### Sign Up
+
+* As an unregistered and unauth user, I want to be able to sign up via a sign-up form
+  * At the '/sign-up' page I'd like to:
+    * Be prompted to enter an email, my first and last name, a username and a password on a clear form
+    * After signing up, I would like to be logged in and redirected to the home page
+  * If at '/sign-up' incorrect/invalid data is entered on the form:
+    * The site should inform of failed validations and reset the form with my valid entries so errors may be corrected 
+
+### Log In
+
+* As a registered/auth user, I want to be able to log in to the site via a login form
+  * At the '/login' page I'd like to:
+    * Be able to enter my email or username and password on a clear form
+    * After successfully logging in, site redirects to user main page
+  * If at '/login' incorrect/invalid data is entered on the form:
+    * The site should inform of failed validations and reset the form with my valid entries so errors may be corrected
+
+### Demo user
+
+* As an example, I want to find an easy and clear way to visit the site as a guest without '/sign-up' or '/login'
+  * At the main splash page of the site I'd like to:
+    * Have a 'Demo User' button available to click with default access to the site as a normal user
+    * This 'Demo User' should have pre-populated data as well as access to common site features to check out various CRUD aspects 
