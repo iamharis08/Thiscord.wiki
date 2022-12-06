@@ -27,7 +27,7 @@ Thiscord, a Discord clone, is a website for users to connect, engage in light di
 * Servers can be edited, updated or deleted by owner user
 * Users can see the channels in joined servers
 
-## 5. Channels
+## 5. Channels (Messages)
 
 * Logged in users can add messages and edit / delete their own messages within channels in joined servers
 * Logged in owners of servers can add and edit / delete specific channels on server
