@@ -27,7 +27,14 @@
     * Have a 'Demo User' button available to click with default access to the site as a normal user
     * This 'Demo User' should have pre-populated data as well as access to common site features to check out various CRUD aspects 
 
+## Servers
 
+### Created Servers/ Joined Servers
+
+* As a user I can create a new server as the owner
+* As a user, I can see all my created servers and all the servers that I have joined
+* Only the user that is the owner of the server can edit the name, server picture, and can configure if server is private or public
+* Only the user of the server I can delete the server and all of its associated contents
 
 ## Live Chat
 
