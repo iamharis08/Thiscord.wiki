@@ -52,7 +52,7 @@
   * Users messages should display in similar 'thread' style fashion as channel messages 
 
 
-## (Server) Channels
+## Channels
 
 ### Visibility / Auth
 * As a user, I want to have certain channels available to view based on login status as well as 'role' status in server
