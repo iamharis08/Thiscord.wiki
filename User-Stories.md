@@ -34,7 +34,7 @@
 * As a user I can create a new server as the owner
 * As a user, I can see all my created servers and all the servers that I have joined
 * Only the user that is the owner of the server can edit the name, server picture, and can configure if server is private or public
-* Only the user of the server I can delete the server and all of its associated contents
+* Only the user of the server can delete the server
 
 ## Live Chat
 
