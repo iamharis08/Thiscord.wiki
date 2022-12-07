@@ -51,3 +51,18 @@
   * User should be receive and respond to messages from other users
   * Users messages should display in similar 'thread' style fashion as channel messages 
 
+
+## (Server) Channels
+
+### Visibility / Auth
+* As a user, I want to have certain channels available to view based on login status as well as 'role' status in server
+  * Certain channels and channel dropdowns will be visible only to certain users of the server and require auth
+* As a server's owner user I want to have auth ability to create and edit / delete channels
+  * Owner should be able to create dropdown/headers for organization as well as create and edit/delete channels 
+
+### Messages and Display
+
+* As a logged in user, I want to be able to add a message as well as edit/delete messages posted within a given channel
+* Messages should be displayed in the center format with timestamps and usernames available as messages content
+
+
