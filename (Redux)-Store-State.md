@@ -18,7 +18,9 @@
       name: str,
       owner_id: int,
       private: bool,
-      channels: {}
+      channels: {},
+      current_channel: {}
+
     },
     all_joined_servers: {}
   },
