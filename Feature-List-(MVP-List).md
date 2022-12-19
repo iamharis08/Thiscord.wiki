@@ -10,31 +10,23 @@ Thiscord, a Discord clone, is a website for users to connect, engage in light di
 * Logged in users are directed to direct messages.
 * Logged out users are directed to log in splash page.
 
-## 2. Live Chat
+## 2. Live Chat (messages)
 
-* Users can send messages in server live chat.
-* Users can edit and delete their own messages.
+* Users can send messages in live chat.
+* Users can see messages sent by other users in live chat
+* Users can login as two demo users to test live chat functionality
 
-## 3. Direct messages
-
-* Users can send and check direct messages from other users.
-* Users can edit and delete their own direct messages.
-* All direct messages are sent in format via private server connection.
-
-## 4. Servers
+## 3. Servers
 
 * Users can create and join public servers
-* Servers can be edited, updated or deleted by owner user
+* Servers can be edited, updated or deleted by the user that owns the server
 * Users can see the channels in joined servers
 
-## 5. Channels (Messages)
+## 4. Channels
 
-* Logged in users can add messages and edit / delete their own messages within channels in joined servers
-* Logged in owners of servers can add and edit / delete specific channels on server
-* Logged in users with specific role can or cannot see given channels
+* Users can add messages within channels in joined servers
+* Users that own servers can add and edit / delete specific channels on servers
 
-## 6. Bonus Feature: Voice Chat
+## 5. Search
 
-* Allow channels in server / private server (direct messages) to host group voice chat with users
-* Users are able to mute/unmute both themselves and the channel
-* Users are able to join and leave the voice chat channel
+* Users can search for specific messages by text in a given channel
